@@ -41,20 +41,8 @@
   @media (max-width:640px){ .sheet{ padding:20px 16px; margin:0; } .row{ flex-direction:column; gap:0; } }
   @media print {
     body { background:#fff; } .chrome,.hint,.audit { display:none !important; }
-    .sheet { margin:0; padding:0; max-width:none; } @page { size:A4; margin:8mm; }
-    .row { flex-direction:row !important; gap:12px !important; }
-    .row i { flex-shrink:0; text-align:right; }
-    /* one-page fit */
-    .sheet { font-size:11.3px; line-height:1.28; }
-    .sheet h1 { font-size:22px; margin:0; }
-    .head { font-size:12.5px; margin:0 0 2px; }
-    .contact { font-size:10px; margin:0 0 2px; }
-    .sheet h2 { font-size:11.5px; margin:8px 0 4px; padding-bottom:2px; border-bottom-width:3px; }
-    .row { margin-top:4px; } .row b { font-size:11.5px; }
-    .sheet p { margin-bottom:2px; }
-    .sheet ul { margin:1px 0 2px; padding-left:16px; } .sheet li { margin-bottom:1px; }
-    .proj { margin-top:4px; }
   }
+  @page { size:A4; margin:0; }
 </style>
 </head>
 <body>
@@ -84,11 +72,11 @@
     <tr><td>Ability to navigate complex organizational systems</td><td>No evidence</td><td>Removed</td></tr>
     <tr><td>Capstone: Framework: Packer, GitHub Actions</td><td>Tech list only</td><td>Four bullets: design, migration, change detection, Terraform</td></tr>
     <tr><td>Two columns, doubled text</td><td>ATS misreads</td><td>Single column, plain text</td></tr>
-    <tr><td>WhatsApp (Coming Soon), Maze, Chatbot, Reference line</td><td>Unfinished or filler</td><td>Cut</td></tr>
+    <tr><td>WhatsApp (Coming Soon), Reference line</td><td>Unfinished or filler</td><td>Cut</td></tr>
   </table>
 
-  <h2>Removed until you confirm evidence</h2>
-  <p class="note">Podman, TensorFlow, PyTorch, Lambda, Pandas, NumPy. Tell me where you used any of them and I will add it back. Add "REST APIs" only if your Jira/Confluence work was REST-based. Add a real capstone result (build time, images, time saved) if you have one.</p>
+  <h2>Skills check</h2>
+  <p class="note">Nothing is held back now: you confirmed Podman, TensorFlow, Lambda, Pandas, NumPy and PyTorch, and they are on the CV. Add "REST APIs" only if your Jira/Confluence work was REST-based. Add a real capstone result (build time, images, time saved) if you have one.</p>
 
   <h2>Work rights (general guidance, not migration advice)</h2>
   <p class="note">Keep visa details off the CV until a 485 or bridging visa is in place. Answer form questions exactly. Mention your plan briefly to recruiters early. Skip roles that need citizenship or PR. Check Home Affairs or a registered migration agent for your own situation.</p>
@@ -104,7 +92,7 @@ const contact = [["Melbourne, VIC"],["+61 414 305 146"],["ankinag18@gmail.com"],
  ["Portfolio","https://ankita001812.github.io/Ankita_portfolio/"]];
 
 const intern = {
-  title:"Digital Research End User Technology Integration Intern", org:"RMIT Information Technology Services (ITS), Melbourne, VIC", dates:"Jul 2025 – Jun 2026  ",
+  title:"Digital Research End User Technology Integration Intern", org:"RMIT Information Technology Services (ITS), Melbourne, VIC | Full-time", dates:"Jul 2025 – Jun 2026",
   deploy:"Completed 12 software deployments through the Microsoft Intune Company Portal for ~6,000 researcher-managed laptops, using PowerShell deployment scripts.",
   gen:"Developed Python automation that generates deployment scripts and testing pipelines, reducing manual deployment effort by ~70%.",
   test:"Authored automated test suites with Robot Framework and Python to validate software deployments.",
@@ -113,7 +101,7 @@ const intern = {
   stack:"Python, PowerShell, Robot Framework, Jira/Confluence APIs, Microsoft Intune, Git, Bitbucket, Linux/Bash"
 };
 const cap = {
-  title:"Automated AWS Image Factory (Capstone Project)", org:"RACE, RMIT University", dates:"Jul 2026   – Nov 2026  ",
+  title:"Automated AWS Image Factory (Capstone Project)", org:"RACE, RMIT University", dates:"Jul 2026 – Nov 2026",
   b:["Designed and built an automated AWS AMI build pipeline using Packer and Ansible, orchestrated by GitHub Actions with OIDC authentication in place of long-lived AWS credentials.",
      "Migrated a legacy EC2 Image Builder process to the automated pipeline.",
      "Implemented logic to detect configuration changes and trigger image rebuilds when required, recorded build history in DynamoDB, and managed previous AMIs.",
@@ -125,25 +113,30 @@ const P = {
   airbnb:["AirBnB – Full-Stack Property Booking Platform","https://github.com/Ankita001812/AirBnB","React.js, Node.js, Express.js, MongoDB","Delivered a full-stack property booking platform with end-to-end database integration."],
   devpilot:["DevPilot – AI Coding Assistant for VS Code (In Progress)","","TypeScript, Python, Flask, Docker, GitHub Actions",["Building a VS Code extension that sends selected code and editor errors to a Flask API and shows AI fix suggestions, so the developer approves before any change is made."]],
   maze:["Algorithms Through Maze","https://github.com/Ankita001812/Algorithms-through-maze","C++","Demonstrated the use of different algorithms to generate and solve mazes."],
+  chatbot:["Portfolio Chatbot","https://ankita001812.github.io/Chatbot-for-portfolio/","HTML, CSS, JavaScript","A chatbot that provides information about my background using keyword-based queries."],
   greenie:["Greenie – E-Commerce Website","https://ankita001812.github.io/Greenie/","React.js, Express.js, MySQL, Bootstrap","Produced a responsive e-commerce website with functional features and a modern UI."]
 };
 const V = {
- master:{tab:"Master", head:"Software &amp; Automation Engineer",
+ master:{tab:"Master", head:"Software Engineer | Automation Engineer | Cloud Engineer",
   sum:"Software Engineer with hands-on industry experience in software deployment, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
-  skills:[["Languages","Python, PowerShell, Java, JavaScript, TypeScript, SQL, C++"],["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, EC2 Image Builder), Terraform, Packer, Ansible, GitHub Actions (CI/CD), OIDC, Docker"],["Automation &amp; Testing","Robot Framework, Python automation, Jira/Confluence API integration, Microsoft Intune"],["Backend &amp; Web","Flask, Node.js, Express.js, React.js, MongoDB, MySQL"],["Tools","Git, Bitbucket, Linux/Bash"],["Machine Learning","Scikit-learn"]],
-  exp:["deploy","gen","test","api","sec"], proj:["devpilot","browse","airbnb","greenie","maze"]},
+  skills:[["Languages","Python, PowerShell, Java, JavaScript, TypeScript, SQL, C++"],["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, EC2 Image Builder, Lambda), Terraform, Packer, Ansible, GitHub Actions (CI/CD), OIDC, Docker, Podman"],["Automation &amp; Testing","Robot Framework, Python automation, Jira/Confluence API integration, Microsoft Intune"],["Backend &amp; Web","Flask, Node.js, Express.js, React.js, MongoDB, MySQL"],["Tools","Git, Bitbucket, Linux/Bash"],["Machine Learning","Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
+  exp:["deploy","gen","test","api","sec"], proj:["devpilot","browse","airbnb","greenie","maze","chatbot"]},
  A:{tab:"A · Software Engineer", head:"Software Engineer",
   sum:"Software Engineer with hands-on industry experience in software development, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
-  skills:[["Languages","Python, Java, JavaScript, TypeScript, SQL, C++, PowerShell"],["Backend &amp; Web","Flask, Node.js, Express.js, React.js, MongoDB, MySQL"],["Automation &amp; Testing","Robot Framework, Python automation, Jira/Confluence API integration"],["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB), Terraform, Packer, Ansible, GitHub Actions (CI/CD), Docker"],["Tools","Git, Bitbucket, Linux/Bash"],["Machine Learning","Scikit-learn"]],
-  exp:["gen","api","test","deploy","sec"], proj:["devpilot","browse","airbnb","greenie","maze"]},
- B:{tab:"B · Backend / Python", head:"Python &amp; Backend Developer",
+  skills:[["Languages","Python, Java, JavaScript, TypeScript, SQL, C++, PowerShell"],["Backend &amp; Web","Flask, Node.js, Express.js, React.js, MongoDB, MySQL"],["Automation &amp; Testing","Robot Framework, Python automation, Jira/Confluence API integration"],["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, Lambda), Terraform, Packer, Ansible, GitHub Actions (CI/CD), Docker, Podman"],["Tools","Git, Bitbucket, Linux/Bash"],["Machine Learning","Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
+  exp:["gen","api","test","deploy","sec"], proj:["devpilot","browse","airbnb","greenie","maze","chatbot"]},
+ B:{tab:"B · Backend / Python", head:"Backend Developer | Python Developer",
   sum:"Software Engineer with hands-on industry experience in software development, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
-  skills:[["Languages","Python, SQL, JavaScript, TypeScript, Java, PowerShell, C++"],["Backend &amp; Databases","Flask, Node.js, Express.js, MongoDB, MySQL, API integration (Jira, Confluence)"],["Automation &amp; Testing","Python automation, Robot Framework, PowerShell"],["Cloud &amp; DevOps","AWS (IAM, S3, DynamoDB), GitHub Actions (CI/CD), Terraform, Docker"],["Tools","Git, Bitbucket, Linux/Bash"],["Frontend &amp; ML","React.js, Scikit-learn"]],
-  exp:["api","gen","test","deploy","sec"], proj:["devpilot","browse","airbnb","greenie","maze"]},
- C:{tab:"C · Cloud / DevOps", head:"Cloud, DevOps &amp; Automation Engineer",
+  skills:[["Languages","Python, SQL, JavaScript, TypeScript, Java, PowerShell, C++"],["Backend &amp; Databases","Flask, Node.js, Express.js, MongoDB, MySQL, API integration (Jira, Confluence)"],["Automation &amp; Testing","Python automation, Robot Framework, PowerShell"],["Cloud &amp; DevOps","AWS (IAM, S3, DynamoDB, Lambda), GitHub Actions (CI/CD), Terraform, Docker, Podman"],["Tools","Git, Bitbucket, Linux/Bash"],["Frontend &amp; ML","React.js, Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
+  exp:["api","gen","test","deploy","sec"], proj:["devpilot","browse","airbnb","greenie","maze","chatbot"]},
+ C:{tab:"C · Cloud / DevOps", head:"Cloud Engineer | DevOps Engineer | Automation Engineer",
   sum:"Software Engineer with hands-on industry experience in software development, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
-  skills:[["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, EC2 Image Builder), Terraform, Packer, Ansible, Docker"],["CI/CD &amp; Automation","GitHub Actions, OIDC, Python automation, PowerShell, Robot Framework, Microsoft Intune"],["Languages","Python, PowerShell, Bash, Java, JavaScript, TypeScript, SQL, C++"],["Tools","Git, Bitbucket, Linux, Jira/Confluence API integration"],["Web &amp; ML","Flask, Node.js, Express.js, React.js, MongoDB, MySQL, Scikit-learn"]],
-  exp:["deploy","gen","test","sec","api"], proj:["devpilot","airbnb","browse"]}
+  skills:[["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, EC2 Image Builder, Lambda), Terraform, Packer, Ansible, Docker, Podman"],["CI/CD &amp; Automation","GitHub Actions, OIDC, Python automation, PowerShell, Robot Framework, Microsoft Intune"],["Languages","Python, PowerShell, Bash, Java, JavaScript, TypeScript, SQL, C++"],["Tools","Git, Bitbucket, Linux, Jira/Confluence API integration"],["Web &amp; ML","Flask, Node.js, Express.js, React.js, MongoDB, MySQL, Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
+   exp:["deploy","gen","test","sec","api"], proj:["devpilot","airbnb","browse","greenie","maze","chatbot"]},
+ D:{tab:"D · Data Engineer", head:"Software Engineer | Data Engineer | Automation Engineer",
+  sum:"Software Engineer with hands-on industry experience in software deployment, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
+  skills:[["Languages","Python, SQL, PowerShell, Java, JavaScript, TypeScript, C++"],["Data &amp; Databases","SQL, MySQL, MongoDB, DynamoDB, Pandas, NumPy, Jira/Confluence API integration"],["Pipelines &amp; Automation","Python automation, GitHub Actions (CI/CD), Robot Framework, Packer, Ansible, Terraform"],["Cloud","AWS (IAM, SSM, S3, DynamoDB, Lambda), Docker, Podman"],["Machine Learning","Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"],["Tools","Git, Bitbucket, Linux/Bash"]],
+  exp:["gen","api","test","deploy","sec"], proj:["devpilot","browse","airbnb","greenie","maze","chatbot"]}
 };
 const checks = ["Pick the version that matches the job title (A, B or C). Use Master if unsure.","Check the ad’s work-rights line. Skip roles that need citizenship or PR.","Match 3 to 5 keywords from the ad to your CV, only where true.","Upload the PDF unless the portal asks for Word.","Give the file a clear name, e.g. Ankita-Nag-Ayshi-CV-C.pdf.","Answer work-rights questions on the form exactly and truthfully.","Check that the LinkedIn and GitHub links open.","Check the headline and dates match your LinkedIn."];
 
@@ -162,10 +155,40 @@ function render(key){
     const nm = p[1] ? "<a href='"+p[1]+"' target='_blank'>"+p[0]+"</a>" : "<a>"+p[0]+"</a>";
     return "<div class='proj'>"+nm+" <span>| "+p[2]+"</span></div><ul>"+li([].concat(p[3]))+"</ul>";
   }).join("");
-  h += "<h2>Education</h2><div class='row'><b>Bachelor of Software Engineering, RMIT University, Melbourne</b><i>Feb 2023 – Nov 2026  </i></div>";
-  h += "<h2>Additional Experience</h2><div class='row'><b>Casual Event Staff, Spark Event Group</b><i>Jul 2023 – Present</i></div><div class='row'><b>Event Staff, Australian Open</b><i>Jan 2025</i></div>";
+  h += "<h2>Education</h2><div class='row'><b>Bachelor of Software Engineering, RMIT University, Melbourne</b><i>2023 – Nov 2026</i></div>";
+  h += "<h2>Additional Experience</h2><div class='row'><b>Casual Event Staff, Spark Event Group</b><i>Jul 2023 – Present</i></div><div class='row'><b>Event Staff, Australian Open</b><i>2025</i></div>";
   document.getElementById("cv").innerHTML = h;
 }
+
+
+// ---- print: fit exactly one A4 page ----
+const printRules = p => `
+${p}.sheet{margin:0;padding:8mm;max-width:none;font-size:var(--pf,11.5px);line-height:1.28}
+${p}.sheet h1{font-size:2em;margin:0}
+${p}.head{font-size:1.1em;margin:0 0 2px}
+${p}.contact{font-size:.88em;margin:0 0 2px}
+${p}.sheet h2{font-size:1.02em;margin:.7em 0 4px;padding-bottom:2px;border-bottom-width:3px}
+${p}.row{flex-direction:row !important;gap:12px !important;margin-top:4px}
+${p}.row b{font-size:1.02em}
+${p}.row i{flex-shrink:0;text-align:right}
+${p}.sheet p{margin-bottom:2px}
+${p}.sheet ul{margin:1px 0 2px;padding-left:16px}
+${p}.sheet li{margin-bottom:1px}
+${p}.proj{margin-top:4px}`;
+const st = document.createElement("style");
+st.textContent = "@media print{" + printRules("") + "}" + printRules(".sim ");
+document.head.appendChild(st);
+function fitOnePage(){
+  const el = document.getElementById("cv"); if (el.hidden) return;
+  document.body.classList.add("sim"); el.style.width = "210mm";
+  let f = 12.8;
+  for (; f > 9.9; f -= 0.1) {
+    document.documentElement.style.setProperty("--pf", f.toFixed(1) + "px");
+    if (el.offsetHeight <= 1030) break;   // A4 is about 1123px tall; keep ~90px spare
+  }
+  document.body.classList.remove("sim"); el.style.width = "";
+}
+window.addEventListener("beforeprint", fitOnePage);
 
 const tabs = document.getElementById("tabs"); let cur = "master";
 function show(key){
@@ -183,7 +206,7 @@ Object.keys(V).concat("audit").forEach(k => {
   b.onclick = () => show(k); tabs.appendChild(b);
 });
 tabs.insertAdjacentHTML("beforeend", "<span class='sp'></span>");
-const pb = document.createElement("button"); pb.textContent = "Print / Save as PDF"; pb.onclick = () => { if(cur==="audit") show("master"); window.print(); };
+const pb = document.createElement("button"); pb.textContent = "Print / Save as PDF"; pb.onclick = () => { if(cur==="audit") show("master"); fitOnePage(); window.print(); };
 tabs.appendChild(pb);
 
 // checklist (browser storage is optional)
@@ -199,3 +222,20 @@ show("master");
 </script>
 </body>
 </html>
+
+<!-- 
+Dear Hiring Manager,
+
+I recently completed my Bachelor of Software Engineering at RMIT University and am keen to apply my industry experience and technical skills in a professional engineering team to this Software Engineering postion.
+
+During my internship at RMIT, I worked on Python automation, API integrations and software testing using Robot Framework. I have also developed full-stack and AI-focused projects using JavaScript, TypeScript, React, Node.js, Flask and Python, gaining experience in building software solutions and working with different technologies.
+
+I enjoy problem-solving, learning new technologies and working collaboratively. I’m particularly interested in this role because it offers the opportunity to contribute to cloud and desktop applications while expanding my skills in modern technologies.
+
+Thank you for considering my application. I have attached my resume and would welcome the opportunity to discuss my suitability for the role.
+
+Kind regards,  
+Ankita Nag Ayshi
+(https://ankita001812.github.io/Ankita_portfolio/) 
+
+-->
