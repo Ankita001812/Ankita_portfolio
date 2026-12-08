@@ -117,27 +117,30 @@ const P = {
   greenie:["Greenie – E-Commerce Website","https://ankita001812.github.io/Greenie/","React.js, Express.js, MySQL, Bootstrap","Produced a responsive e-commerce website with functional features and a modern UI."]
 };
 const V = {
- master:{tab:"Master", head:"Software Engineer | Automation Engineer | Cloud Engineer",
+ master:{tab:"E · Automation Engineer", head:"Automation Engineer",
   sum:"Software Engineer with hands-on industry experience in software deployment, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
-  skills:[["Languages","Python, PowerShell, Java, JavaScript, TypeScript, SQL, C++"],["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, EC2 Image Builder, Lambda), Terraform, Packer, Ansible, GitHub Actions (CI/CD), OIDC, Docker, Podman"],["Automation &amp; Testing","Robot Framework, Python automation, Jira/Confluence API integration, Microsoft Intune"],["Backend &amp; Web","Flask, Node.js, Express.js, React.js, MongoDB, MySQL"],["Tools","Git, Bitbucket, Linux/Bash"],["Machine Learning","Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
+  skills:[["Languages","Python, PowerShell, Java, JavaScript, TypeScript, SQL, C++"],["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, EC2 Image Builder, Lambda), Terraform, Packer, Ansible, GitHub Actions (CI/CD), OIDC, Docker, Podman"],["Automation &amp; Testing","Robot Framework, Python automation, Jira/Confluence API integration, Microsoft Intune"],["Backend &amp; Web","Flask, Node.js, Express.js, React.js, MongoDB, MySQL"],["Tools","Git, Bitbucket, Linux/Bash"],["Machine Learning &amp; Data","Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
   exp:["deploy","gen","test","api","sec"], proj:["devpilot","browse","airbnb","greenie","maze","chatbot"]},
  A:{tab:"A · Software Engineer", head:"Software Engineer",
   sum:"Software Engineer with hands-on industry experience in software development, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
   skills:[["Languages","Python, Java, JavaScript, TypeScript, SQL, C++, PowerShell"],["Backend &amp; Web","Flask, Node.js, Express.js, React.js, MongoDB, MySQL"],["Automation &amp; Testing","Robot Framework, Python automation, Jira/Confluence API integration"],["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, Lambda), Terraform, Packer, Ansible, GitHub Actions (CI/CD), Docker, Podman"],["Tools","Git, Bitbucket, Linux/Bash"],["Machine Learning","Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
   exp:["gen","api","test","deploy","sec"], proj:["devpilot","browse","airbnb","greenie","maze","chatbot"]},
- B:{tab:"B · Backend / Python", head:"Backend Developer | Python Developer",
+ B:{tab:"B · Backend Engineer", head:"Backend Engineer",
   sum:"Software Engineer with hands-on industry experience in software development, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
   skills:[["Languages","Python, SQL, JavaScript, TypeScript, Java, PowerShell, C++"],["Backend &amp; Databases","Flask, Node.js, Express.js, MongoDB, MySQL, API integration (Jira, Confluence)"],["Automation &amp; Testing","Python automation, Robot Framework, PowerShell"],["Cloud &amp; DevOps","AWS (IAM, S3, DynamoDB, Lambda), GitHub Actions (CI/CD), Terraform, Docker, Podman"],["Tools","Git, Bitbucket, Linux/Bash"],["Frontend &amp; ML","React.js, Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
   exp:["api","gen","test","deploy","sec"], proj:["devpilot","browse","airbnb","greenie","maze","chatbot"]},
- C:{tab:"C · Cloud / DevOps", head:"Cloud Engineer | DevOps Engineer | Automation Engineer",
+ C:{tab:"C · Cloud Engineer", head:"Cloud Engineer",
   sum:"Software Engineer with hands-on industry experience in software development, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
   skills:[["Cloud &amp; DevOps","AWS (IAM, SSM, S3, DynamoDB, EC2 Image Builder, Lambda), Terraform, Packer, Ansible, Docker, Podman"],["CI/CD &amp; Automation","GitHub Actions, OIDC, Python automation, PowerShell, Robot Framework, Microsoft Intune"],["Languages","Python, PowerShell, Bash, Java, JavaScript, TypeScript, SQL, C++"],["Tools","Git, Bitbucket, Linux, Jira/Confluence API integration"],["Web &amp; ML","Flask, Node.js, Express.js, React.js, MongoDB, MySQL, Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"]],
    exp:["deploy","gen","test","sec","api"], proj:["devpilot","airbnb","browse","greenie","maze","chatbot"]},
- D:{tab:"D · Data Engineer", head:"Software Engineer | Data Engineer | Automation Engineer",
+ D:{tab:"D · Data Engineer", head:"Data Engineer",
   sum:"Software Engineer with hands-on industry experience in software deployment, automation, testing, cloud technologies and machine learning. Skilled in developing software solutions, streamlining processes and integrating APIs, with a strong problem-solving mindset and eagerness to learn new technologies.",
   skills:[["Languages","Python, SQL, PowerShell, Java, JavaScript, TypeScript, C++"],["Data &amp; Databases","SQL, MySQL, MongoDB, DynamoDB, Pandas, NumPy, Jira/Confluence API integration"],["Pipelines &amp; Automation","Python automation, GitHub Actions (CI/CD), Robot Framework, Packer, Ansible, Terraform"],["Cloud","AWS (IAM, SSM, S3, DynamoDB, Lambda), Docker, Podman"],["Machine Learning","Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"],["Tools","Git, Bitbucket, Linux/Bash"]],
   exp:["gen","api","test","deploy","sec"], proj:["devpilot","browse","airbnb","greenie","maze","chatbot"]}
 };
+// every CV carries the same full content; only the job title differs
+const FULL = V.master;
+["A","B","C","D"].forEach(k => { V[k].sum = FULL.sum; V[k].skills = FULL.skills; V[k].exp = FULL.exp; V[k].proj = FULL.proj; });
 const checks = ["Pick the version that matches the job title (A, B or C). Use Master if unsure.","Check the ad’s work-rights line. Skip roles that need citizenship or PR.","Match 3 to 5 keywords from the ad to your CV, only where true.","Upload the PDF unless the portal asks for Word.","Give the file a clear name, e.g. Ankita-Nag-Ayshi-CV-C.pdf.","Answer work-rights questions on the form exactly and truthfully.","Check that the LinkedIn and GitHub links open.","Check the headline and dates match your LinkedIn."];
 
 const li = a => a.map(t => "<li>"+t+"</li>").join("");
@@ -197,7 +200,7 @@ function show(key){
   document.getElementById("cv").hidden = isAudit;
   document.getElementById("audit").hidden = !isAudit;
   document.getElementById("hint").hidden = isAudit;
-  if(!isAudit) render(key);
+  if(!isAudit){ render(key); document.title = "Ankita Nag Ayshi – " + V[key].head + " CV"; }
   [...tabs.querySelectorAll("button[data-k]")].forEach(b => b.classList.toggle("on", b.dataset.k === key));
 }
 Object.keys(V).concat("audit").forEach(k => {
