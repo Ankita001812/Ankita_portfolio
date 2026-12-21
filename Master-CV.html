@@ -94,7 +94,7 @@ const contact = [["Melbourne, VIC"],["+61 414 305 146"],["ankinag18@gmail.com"],
 const intern = {
   title:"Digital Research End User Technology Integration Intern", org:"RMIT Information Technology Services (ITS), Melbourne, VIC | Full-time", dates:"Jul 2025 – Jun 2026",
   deploy:"Delivered 12 software deployments through Microsoft Intune Company Portal for approximately 6,000 researcher-managed laptops using deployment scripts.",
-  gen:"Developed Python automation that generates deployment scripts and testing pipelines, reducing manual deployment effort by ~70%.",
+  gen:"Developed Python automation that generates deployment scripts and testing pipelines, reducing manual effort from around 5 hours to 2 hours.",
   test:"Authored automated test suites with Robot Framework and Python to validate software deployments.",
   api:"Automated Jira ticket creation and Confluence page generation from Excel data using the Jira and Confluence APIs, streamlining cross-team workflows.",
   sec:"Met enterprise security and software-licensing requirements when deploying across a large institutional device fleet.",
@@ -109,7 +109,7 @@ const cap = {
   stack:"Packer, Ansible, Terraform, GitHub Actions, AWS (IAM, SSM, S3, DynamoDB), OIDC"
 };
 const P = {
-  browse:["BrowseStyle – ML Fashion Recommendation Web App","https://github.com/Ankita001812/BrowseStyle/","Python, Flask, Scikit-learn, NLP","Created a Flask web application that uses a machine learning model to analyse product reviews and generate recommendations."],
+  browse:["BrowseStyle – ML Fashion Recommendation Web App","https://github.com/Ankita001812/BrowseStyle/","Python, Flask, Scikit-learn, NLP","Built a fashion recommendation app using vector-based search to find relevant product reviews and analyse positive and negative customer feedback."],
   airbnb:["AirBnB – Full-Stack Property Booking Platform","https://github.com/Ankita001812/AirBnB","React.js, Node.js, Express.js, MongoDB","Delivered a full-stack property booking platform with end-to-end database integration."],
   devpilot:["DevPilot – AI Coding Assistant for VS Code (In Progress)","","TypeScript, Python, Flask, Docker, GitHub Actions",["Building a VS Code extension that sends selected code and editor errors to a Flask API and shows AI fix suggestions, so the developer approves before any change is made."]],
   maze:["Algorithms Through Maze","https://github.com/Ankita001812/Algorithms-through-maze","C++","Demonstrated the use of different algorithms to generate and solve mazes."],
@@ -141,7 +141,24 @@ const V = {
 // every CV carries the same full content; only the job title differs
 const FULL = V.master;
 ["A","B","C","D"].forEach(k => { V[k].sum = FULL.sum; V[k].skills = FULL.skills; V[k].exp = FULL.exp; V[k].proj = FULL.proj; });
-const checks = ["Pick the version that matches the job title (A, B or C). Use Master if unsure.","Check the ad’s work-rights line. Skip roles that need citizenship or PR.","Match 3 to 5 keywords from the ad to your CV, only where true.","Upload the PDF unless the portal asks for Word.","Give the file a clear name, e.g. Ankita-Nag-Ayshi-CV-C.pdf.","Answer work-rights questions on the form exactly and truthfully.","Check that the LinkedIn and GitHub links open.","Check the headline and dates match your LinkedIn."];
+
+// F · AI Engineer: its own content, with machine learning first
+V.AI = {
+  tab: "F · AI Engineer", head: "AI Engineer",
+  sum: "Software Engineer with enterprise automation experience, cloud infrastructure exposure and hands-on machine learning project work. Skilled in developing software solutions, integrating APIs and building ML-powered applications, with a strong problem-solving mindset and ability to adapt to new technologies.",
+  skills: [
+    ["Languages", "Python, TypeScript, JavaScript, SQL, Java, C++, PowerShell"],
+    ["Machine Learning", "Scikit-learn, Pandas, NumPy, PyTorch (CNN), TensorFlow"],
+    ["Backend &amp; APIs", "Flask, Node.js, Express.js, API integration (Jira, Confluence), MongoDB, MySQL"],
+    ["Cloud &amp; DevOps", "AWS (IAM, SSM, S3, DynamoDB, Lambda), Docker, Podman, GitHub Actions (CI/CD), Terraform, Packer, Ansible"],
+    ["Automation &amp; Testing", "Python automation, Robot Framework, PowerShell"],
+    ["Tools", "Git, Bitbucket, Linux/Bash"]
+  ],
+  exp: ["gen", "api", "test", "deploy", "sec"],
+  proj: ["browse", "devpilot", "airbnb", "greenie", "maze", "chatbot"]
+};
+
+const checks = ["Pick the version that matches the job title (A, B, C, D or F). Use E if unsure.","Check the ad’s work-rights line. Skip roles that need citizenship or PR.","Match 3 to 5 keywords from the ad to your CV, only where true.","Upload the PDF unless the portal asks for Word.","Give the file a clear name, e.g. Ankita-Nag-Ayshi-CV-C.pdf.","Answer work-rights questions on the form exactly and truthfully.","Check that the LinkedIn and GitHub links open.","Check the headline and dates match your LinkedIn."];
 
 const li = a => a.map(t => "<li>"+t+"</li>").join("");
 const capHtml = () => "<div class='row'><b>"+cap.title+"</b><i>"+cap.dates+"</i></div><p class='sub'>"+cap.org+"</p><ul>"+li(cap.b)+"</ul><p><b>Tech:</b> "+cap.stack+"</p>";
